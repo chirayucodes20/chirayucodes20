@@ -149,7 +149,6 @@ Software Engineering
 
 ---
 
-# 🛠️ Tech Arsenal
 
 ## 💻 Languages
 
